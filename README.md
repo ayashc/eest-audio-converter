@@ -1,3 +1,4 @@
+
 # Eest Audio Converter
 
 Desktop FLAC to MP3 converter with metadata and cover art preservation.
@@ -28,3 +29,7 @@ python -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 python -m PyInstaller --noconfirm --clean --windowed --onefile --name "EestAudioConverter" --icon assets\eest_audio_converter.ico app.py
+=======
+# eest-audio-converter
+Desktop FLAC to MP3 converter with metadata and cover art preservation
+
