@@ -19,7 +19,7 @@ Download the latest Windows build from the Releases page.
 1. Open the app
 2. Choose a FLAC file or folder
 3. Choose output folder
-4. Select bitrate
+4. Select bitrate (optional)
 5. Click Convert
 
 ## Build from source
