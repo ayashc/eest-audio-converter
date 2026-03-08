@@ -4,7 +4,7 @@
 Desktop FLAC to MP3 converter with metadata and cover art preservation.
 
 ## Features
-- Convert FLAC to MP3
+- Convert FLAC to MP3 (for now onlu tjat option is available)
 - Preserve tags
 - Preserve embedded cover art
 - Folder conversion
