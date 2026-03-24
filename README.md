@@ -1,5 +1,5 @@
 
-# Eest Audio Converter
+# Eest Audio Converter (WIP, Early Pre-Release)
 
 Desktop FLAC to MP3 converter with metadata and cover art preservation.
 
